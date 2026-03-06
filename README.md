@@ -27,6 +27,10 @@ Remove applied jobs
 
 Data persistence using localStorage
 
+## Demo Video
+
+https://github.com/kaushik038/job-application-tracker/blob/main/Screen%20Recording%202026-03-06%20at%204.32.47%E2%80%AFPM.mov
+
 ## Project Structure
 
 ```
